@@ -54,7 +54,20 @@ john --show myhashes.txt
 4. **Password Recovery** – Successfully cracked passwords are displayed.
 
 ## OUTPUT:
-Cracked Passwords from Hash File
+### Cracked Passwords from Hash File
+<br>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/16c2bd13-6cec-40c1-8323-6a38b716ff35" />
+<br>
+<br>
+<img width="633" height="135" alt="image" src="https://github.com/user-attachments/assets/de0ac7b8-e18d-4086-9401-b6389efa5a9e" />
+<br>
+<br>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/390dda4c-6a06-4831-b57e-0cfe2c6f89f7" />
+<br>
+<br>
+<img width="1430" height="456" alt="image" src="https://github.com/user-attachments/assets/685e3a07-7000-45ca-9e4f-c4b67fda760b" />
+<br>
+<br>
 
 ## RESULT:
 The password hashes were successfully cracked using John the Ripper.
